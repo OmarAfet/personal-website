@@ -62,7 +62,7 @@ export const resources: Record<string, Resource> = {
     operationId: "getCtfStats",
     summary: "Get CTF statistics",
     description:
-      "FlagYard rank, level, points, solves by difficulty, completion per lab, and team results in CTF events.",
+      "FlagYard rank, level, points, solves by difficulty, completion per lab, and results in CTF events (team and solo).",
     schema: "CtfStats",
     object: () => ({
       fetchedAt: stats.fetchedAt,

@@ -177,6 +177,18 @@ const hosts: Host[] = [
     tags: ["ai", "llm", "typescript"],
   },
   {
+    port: 8005,
+    state: "open",
+    service: "cv-reviewer",
+    version: "Python · LangGraph · Groq",
+    title:
+      "Multi-agent CV screening: masks personal data, blocks prompt injection, a person decides.",
+    note: "SDAIA Academy, Advanced Agentic AI Systems Engineering · team final project",
+    code: gh("sdaia-agentic-ai-cv-reviewer"),
+    year: "2026",
+    tags: ["ai", "security", "llm", "python"],
+  },
+  {
     port: 6463,
     state: "open",
     service: "discord-tab",

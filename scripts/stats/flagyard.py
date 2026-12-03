@@ -12,9 +12,14 @@ from flagyard_mcp.api import Client
 
 # Events the site lists, in the site's order. Black Hat MEA comes first although
 # Madar is newer: it is the harder event with more teams (Omar, 2026-10-19).
+# Tatahadda Cyber? (تتحدى سايبر؟, 2026-12-01 to 12-03) is last: solo, 6 challenges,
+# and 56 of 187 players reached the full score, so its rank is a tie-break on time.
+# The console font has no Arabic, so names are transliterated.
+# Tuwaiq Nights CTF (2026-03) is left out: 0 points.
 EVENTS = (
     ("3468f495-a92c-498b-90c2-994dfb99ea0b", "Black Hat MEA CTF 2026", "Qualifier"),
     ("01a0e83b-fc2e-7f05-92ab-8f70e84c8739", "Madar Al-Himaya CTF", "Qualifier"),
+    ("01a187f5-054f-7fde-ac0b-da3017827683", "Tatahadda Cyber? CTF", "Solo"),
 )
 
 
@@ -26,6 +31,8 @@ def event(c: Client, me: str, event_id: str, name: str, stage: str) -> dict:
         "name": name,
         "stage": stage,
         "end": o["event"]["eventEndAt"][:10],
+        # One player per team: the page says "players" and shows no team name.
+        "solo": o["event"]["teamMaxCapacity"] == 1,
         "team": team["name"],
         "captain": team["captain"] == me,
         "rank": team["rank"],

@@ -76,7 +76,7 @@ function home() {
     "",
     ...fy.events.map(
       (e) =>
-        `- ${md(`${e.name} · ${e.stage}`, e.url)} (${e.end}): ${ordinal(e.rank)} of ${n(e.teams)} teams · team ${e.team}${e.captain ? " (captain)" : ""} · ${e.teamSolves} of ${e.challenges} solved · mine: ${e.mySolves} solves, ${n(e.myPoints)} of ${n(e.points)} points${e.myFirstBloods ? `, ${e.myFirstBloods} first blood(s)` : ""}`,
+        `- ${md(`${e.name} · ${e.stage}`, e.url)} (${e.end}): ${ordinal(e.rank)} of ${n(e.teams)} ${e.solo ? "players · solo" : `teams · team ${e.team}${e.captain ? " (captain)" : ""}`} · ${e.teamSolves} of ${e.challenges} solved · mine: ${e.mySolves} solves, ${n(e.myPoints)} of ${n(e.points)} points${e.myFirstBloods ? `, ${e.myFirstBloods} first blood(s)` : ""}`,
     ),
     "",
     `Writeups: ${stats.writeups.challenges} challenges, ${stats.writeups.solved} solved, at ${md("/ctf-writeups", "/ctf-writeups")}.`,

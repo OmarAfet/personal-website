@@ -115,6 +115,7 @@ const schemas = {
                 name: str,
                 stage: str,
                 end: { type: "string", format: "date" },
+                solo: { type: "boolean" },
                 team: str,
                 captain: { type: "boolean" },
                 rank: int,

@@ -94,14 +94,14 @@ export function FlagYardEvents() {
             <dt>rank</dt>
             <dd>
               <b>
-                {ordinal(e.rank)} of {n(e.teams)} teams
+                {ordinal(e.rank)} of {n(e.teams)} {e.solo ? "players" : "teams"}
               </b>{" "}
               ({top(e.rank, e.teams)})
             </dd>
             <dt>team</dt>
             <dd>
-              {e.team}
-              {e.captain ? ", captain: me" : ""} · {e.teamSolves} of{" "}
+              {e.solo ? "solo" : e.team}
+              {!e.solo && e.captain ? ", captain: me" : ""} · {e.teamSolves} of{" "}
               {e.challenges} challenges solved
             </dd>
             <dt>mine</dt>

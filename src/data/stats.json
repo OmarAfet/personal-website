@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-10-19",
+  "fetchedAt": "2026-12-03",
   "flagyard": {
     "username": "OmarAfet",
     "url": "https://flagyard.com/profile/7820/overview",
-    "rank": 56,
-    "players": 7551,
-    "points": 18280,
+    "rank": 53,
+    "players": 7748,
+    "points": 19348,
     "level": "Guru",
-    "firstBloods": 1,
-    "solves": 131,
+    "firstBloods": 3,
+    "solves": 135,
     "byDifficulty": {
-      "easy": 77,
-      "hard": 27,
+      "easy": 83,
+      "hard": 30,
       "insane": 10,
-      "medium": 42
+      "medium": 43
     },
     "labs": [
       {
@@ -24,32 +24,25 @@
         "maxPoints": 5435
       },
       {
-        "name": "Reverse Engineering",
+        "name": "Crypto",
         "solved": 19,
         "challenges": 19,
-        "points": 3240,
-        "maxPoints": 3240
-      },
-      {
-        "name": "Crypto",
-        "solved": 18,
-        "challenges": 18,
-        "points": 3100,
-        "maxPoints": 3100
+        "points": 3370,
+        "maxPoints": 3370
       },
       {
         "name": "Web",
-        "solved": 15,
-        "challenges": 15,
-        "points": 2400,
-        "maxPoints": 2400
+        "solved": 16,
+        "challenges": 16,
+        "points": 2670,
+        "maxPoints": 2670
       },
       {
         "name": "PWN",
-        "solved": 6,
-        "challenges": 6,
-        "points": 1120,
-        "maxPoints": 1120
+        "solved": 7,
+        "challenges": 7,
+        "points": 1390,
+        "maxPoints": 1390
       },
       {
         "name": "Competitive Reversing",
@@ -80,6 +73,13 @@
         "maxPoints": 50
       },
       {
+        "name": "Reverse Engineering",
+        "solved": 20,
+        "challenges": 22,
+        "points": 3390,
+        "maxPoints": 3690
+      },
+      {
         "name": "CyberNights CTF 2025",
         "solved": 20,
         "challenges": 23,
@@ -108,6 +108,7 @@
         "name": "Black Hat MEA CTF 2026",
         "stage": "Qualifier",
         "end": "2026-09-06",
+        "solo": false,
         "team": "M7_",
         "captain": true,
         "rank": 129,
@@ -124,6 +125,7 @@
         "name": "Madar Al-Himaya CTF",
         "stage": "Qualifier",
         "end": "2026-10-18",
+        "solo": false,
         "team": "Vexon",
         "captain": false,
         "rank": 6,
@@ -135,32 +137,62 @@
         "myPoints": 1395,
         "myFirstBloods": 2,
         "url": "https://flagyard.com/events/01a0e83b-fc2e-7f05-92ab-8f70e84c8739"
+      },
+      {
+        "name": "Tatahadda Cyber? CTF",
+        "stage": "Solo",
+        "end": "2026-12-03",
+        "solo": true,
+        "team": "M7.",
+        "captain": true,
+        "rank": 55,
+        "teams": 187,
+        "points": 720,
+        "teamSolves": 6,
+        "challenges": 6,
+        "mySolves": 6,
+        "myPoints": 720,
+        "myFirstBloods": 0,
+        "url": "https://flagyard.com/events/01a187f5-054f-7fde-ac0b-da3017827683"
       }
     ]
   },
   "bugbounty": {
     "verified": true,
-    "valid": 7,
+    "valid": 11,
     "severity": {
       "critical": 1,
-      "high": 4,
-      "medium": 2
+      "high": 5,
+      "medium": 5
     },
-    "accepted": 3,
-    "duplicates": 3,
+    "accepted": 4,
+    "duplicates": 6,
     "downgraded": 1,
     "fixed": 2,
-    "triage": 1
+    "triage": 0
   },
   "coderhub": {
-    "challenges": 215,
+    "challenges": 219,
     "solved": {
-      "Python": 180,
+      "Python": 181,
       "JavaScript": 87
-    }
+    },
+    "activities": [
+      {
+        "name": "Security Solutions Challenge",
+        "start": "2026-11-01",
+        "open": true,
+        "challenges": 10,
+        "registered": 837,
+        "ranked": 61,
+        "rank": 2,
+        "solved": 10,
+        "url": "https://coderhub.tuwaiq.edu.sa/activities/9987b95c-ff1c-4805-afbb-6543cc17fc68/view"
+      }
+    ]
   },
   "writeups": {
-    "challenges": 182,
-    "solved": 158
+    "challenges": 191,
+    "solved": 167
   }
 }

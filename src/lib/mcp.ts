@@ -45,8 +45,8 @@ export const tools = [
   {
     name: "omarafet_get_ctf_stats",
     title: "Get Omar Afet's CTF statistics",
-    description:
-      "Omar's FlagYard rank, level, points, solves by difficulty, completion per lab, and his teams' results in CTF events (Black Hat MEA CTF 2026 and Madar Al-Himaya CTF qualifiers).",
+    // Event names come from stats.json, so a new event cannot leave this stale.
+    description: `Omar's FlagYard rank, level, points, solves by difficulty, completion per lab, and his results in CTF events (${stats.flagyard.events.map((e) => `${e.name} ${e.stage.toLowerCase()}`).join(", ")}).`,
     inputSchema: noArgs,
     annotations: { title: "Get CTF statistics", ...readOnly },
   },

@@ -71,6 +71,19 @@ Content lives in `src/data`, not in components. To add a project, add a host to
   underline hyperlinks.
 - **No Tailwind, no shadcn/ui:** one stylesheet on a fixed 8x16 cell grid; widths are in `ch`.
 
+## Decisions (2026-12-04)
+
+- **Solo CTF events** say "players" and show no team name (`solo` in `stats.json`, from the
+  event's team size). Tatahadda Cyber? CTF is listed: Omar solved all 6 challenges. Its rank
+  (55th of 187) is a tie-break on time, as 56 players reached the full score.
+- **CoderHub contests come from the sync**, not from hand-typed text: the Security Solutions
+  Challenge has no end date, so its rank can change. "Ranked" counts the leaderboard (players
+  with at least one solve, 61), not the sign-ups (837), which would overstate the field.
+- **SDAIA Academy program:** the certificate is under `courses`; its final project is the
+  `cv-reviewer` host on port 8005, next to the other AI hosts (8000–8004).
+- **Left out:** files in Omar's private workspace that are registrations or plans, not
+  achievements. This repository is public, so they are not named here.
+
 ## For agents
 
 - **Markdown:** every page answers `Accept: text/markdown` (and `/<page>.md`, `?mode=agent`) with

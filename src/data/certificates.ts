@@ -90,6 +90,13 @@ export const certificates: { dir: string; files: Certificate[] }[] = [
   {
     dir: "courses",
     files: [
+      // 5-day onsite program, 2026-11-15 to 11-19. No public verification
+      // page was found: the PDF holds no URL.
+      {
+        issuer: "sdaia-academy",
+        date: "2026-11-19",
+        name: "advanced-agentic-ai-systems-engineering",
+      },
       {
         issuer: "calarts",
         date: "2024-08-23",

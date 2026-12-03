@@ -31,10 +31,13 @@ export function ordinal(x: number) {
 }
 const fy = stats.flagyard;
 const bb = stats.bugbounty;
+// UTC: a date-only ISO string is UTC midnight, so the 1st of a month would
+// print as the month before on a machine west of UTC.
 const month = (iso: string) =>
   new Date(iso).toLocaleDateString("en-US", {
     month: "short",
     year: "numeric",
+    timeZone: "UTC",
   });
 
 export const achievements: { section: string; items: Achievement[] }[] = [
@@ -46,7 +49,9 @@ export const achievements: { section: string; items: Achievement[] }[] = [
         mark: "+" as const,
         when: month(e.end),
         what: `${e.name} · ${e.stage}`,
-        result: `${ordinal(e.rank)} of ${n(e.teams)} teams${e.captain ? ", as captain" : ""}`,
+        result: e.solo
+          ? `${ordinal(e.rank)} of ${n(e.teams)} players`
+          : `${ordinal(e.rank)} of ${n(e.teams)} teams${e.captain ? ", as captain" : ""}`,
         href: e.url,
       })),
       {
@@ -74,6 +79,15 @@ export const achievements: { section: string; items: Achievement[] }[] = [
   {
     section: "competitions",
     items: [
+      // From stats.json, as the rank of an open contest can still change.
+      // "ranked" = players with at least one solve, not every sign-up.
+      ...stats.coderhub.activities.map((a) => ({
+        mark: "+" as const,
+        when: month(a.start),
+        what: `CoderHub ${a.name}`,
+        result: `${ordinal(a.rank)} of ${n(a.ranked)} ranked, ${a.solved} of ${a.challenges} solved${a.open ? ", still open" : ""}`,
+        href: a.url,
+      })),
       {
         mark: "+",
         when: "Jul 2026",
@@ -109,6 +123,12 @@ export const achievements: { section: string; items: Achievement[] }[] = [
   {
     section: "took part",
     items: [
+      {
+        mark: "*",
+        when: "Nov 2026",
+        what: "SDAIA Academy, Advanced Agentic AI Systems Engineering",
+        result: "completed, built AI CV Reviewer",
+      },
       {
         mark: "*",
         when: "2026",
