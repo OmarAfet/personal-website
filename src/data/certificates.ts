@@ -15,6 +15,13 @@ export const certificates: { dir: string; files: Certificate[] }[] = [
   {
     dir: "security",
     files: [
+      // Hands-on certification, not a course, so it heads the folder.
+      {
+        issuer: "ine-security",
+        date: "2026-12-19",
+        name: "ecppt-certified-professional-penetration-tester",
+        href: "https://certs.ine.com/a7421deb-b2b9-4f4f-a11c-085195d53ca2",
+      },
       {
         issuer: "isc2",
         date: "2025-01-30",
