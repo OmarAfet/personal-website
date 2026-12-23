@@ -61,6 +61,10 @@ export const metadata: Metadata = {
     // The Markdown twin of the page, for agents (see src/proxy.ts).
     types: { "text/markdown": "/index.md" },
   },
+  // Google Search Console ownership (property https://omarafet.vercel.app/,
+  // which covers the /ctf-writeups and /coderhub zones too). The code is
+  // public by design; without it the property loses its verification.
+  verification: { google: "84R-MXfFBQQeAlEWRKwnhD9BwzHMTQJ6QER6pxao6SQ" },
   // Tells is-agentic.com which checks fit this site: a personal content site.
   other: { "is-agentic-site-type": "content" },
   openGraph: {
