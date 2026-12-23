@@ -94,7 +94,7 @@ export const config = {
         "/((?!_next/|_vercel/|md/|mcp|api(?:/|$)|openapi\\.json|\\.well-known/|ctf-writeups|coderhub)[^.]*)",
       missing: [{ type: "header", key: "accept", value: "text/html,.*" }],
     },
-    // The .md twins.
-    "/(.*\\.md)",
+    // The .md twins. The zones serve their own .md files ("Copy Markdown").
+    "/((?!ctf-writeups/|coderhub/).*\\.md)",
   ],
 };
