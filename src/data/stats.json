@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-03",
+  "fetchedAt": "2026-12-24",
   "flagyard": {
     "username": "OmarAfet",
     "url": "https://flagyard.com/profile/7820/overview",
-    "rank": 53,
-    "players": 7748,
-    "points": 19348,
+    "rank": 45,
+    "players": 7775,
+    "points": 20132,
     "level": "Guru",
-    "firstBloods": 3,
-    "solves": 135,
+    "firstBloods": 4,
+    "solves": 138,
     "byDifficulty": {
       "easy": 83,
-      "hard": 30,
+      "hard": 32,
       "insane": 10,
-      "medium": 43
+      "medium": 44
     },
     "labs": [
       {
@@ -32,10 +32,10 @@
       },
       {
         "name": "Web",
-        "solved": 16,
-        "challenges": 16,
-        "points": 2670,
-        "maxPoints": 2670
+        "solved": 18,
+        "challenges": 18,
+        "points": 3120,
+        "maxPoints": 3120
       },
       {
         "name": "PWN",
@@ -74,10 +74,10 @@
       },
       {
         "name": "Reverse Engineering",
-        "solved": 20,
-        "challenges": 22,
-        "points": 3390,
-        "maxPoints": 3690
+        "solved": 21,
+        "challenges": 23,
+        "points": 3670,
+        "maxPoints": 3970
       },
       {
         "name": "CyberNights CTF 2025",
@@ -141,7 +141,7 @@
       {
         "name": "Tatahadda Cyber? CTF",
         "stage": "Solo",
-        "end": "2026-12-03",
+        "end": "2026-12-21",
         "solo": true,
         "team": "M7.",
         "captain": true,
@@ -159,20 +159,20 @@
   },
   "bugbounty": {
     "verified": true,
-    "valid": 11,
+    "valid": 12,
     "severity": {
-      "critical": 1,
+      "critical": 2,
       "high": 5,
       "medium": 5
     },
     "accepted": 4,
-    "duplicates": 6,
+    "duplicates": 7,
     "downgraded": 1,
     "fixed": 2,
-    "triage": 0
+    "triage": 3
   },
   "coderhub": {
-    "challenges": 219,
+    "challenges": 220,
     "solved": {
       "Python": 181,
       "JavaScript": 87
@@ -183,8 +183,8 @@
         "start": "2026-11-01",
         "open": true,
         "challenges": 10,
-        "registered": 837,
-        "ranked": 61,
+        "registered": 929,
+        "ranked": 76,
         "rank": 2,
         "solved": 10,
         "url": "https://coderhub.tuwaiq.edu.sa/activities/9987b95c-ff1c-4805-afbb-6543cc17fc68/view"
@@ -192,7 +192,7 @@
     ]
   },
   "writeups": {
-    "challenges": 191,
-    "solved": 167
+    "challenges": 193,
+    "solved": 169
   }
 }
