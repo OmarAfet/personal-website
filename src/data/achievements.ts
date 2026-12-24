@@ -77,6 +77,21 @@ export const achievements: { section: string; items: Achievement[] }[] = [
     ],
   },
   {
+    // Apart from "bug bounty": these are public GitHub advisories for open-source
+    // projects, not bugbounty.sa reports, so they stay out of its count (Omar,
+    // 2026-12-24). List only published advisories that credit Omar.
+    section: "security advisories",
+    items: [
+      {
+        mark: "+",
+        when: "Dec 2026",
+        what: "Microdot, GHSA-9x43-3782-6fvv",
+        result: "credited reporter of an infinite loop, medium, fixed in 2.8.1",
+        href: "https://github.com/miguelgrinberg/microdot/security/advisories/GHSA-9x43-3782-6fvv",
+      },
+    ],
+  },
+  {
     section: "competitions",
     items: [
       // From stats.json, as the rank of an open contest can still change.
