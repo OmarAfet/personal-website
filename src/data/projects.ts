@@ -4,7 +4,7 @@ import stats from "./stats.json";
 // "attack surface"). STATE says what a visitor can open: open = a public site or
 // repository, filtered = private, closed = archived or offline. Ports are picked
 // to fit the project where one fits: 997 is the Saudi ambulance number, 2222 is
-// Cowrie's SSH port, 25565 is Minecraft's, 6463 is Discord's local RPC port, and
+// Cowrie's SSH port, 6379 is Redis's, 25565 is Minecraft's, 6463 is Discord's local RPC port, and
 // 7878 is the Rust book's web-server example. nmap sorts by port, so archived and
 // small projects sit on high ports and the scan opens with the strongest work.
 export type Host = {
@@ -102,6 +102,20 @@ const hosts: Host[] = [
     href: "https://dc-designer.vercel.app",
     year: "2026",
     tags: ["product", "typescript"],
+  },
+  {
+    // Added 2026-12-30. 6379 is Redis's port: the relay's jobs (Sidekiq) and
+    // WebSockets (Action Cable) run on Redis.
+    port: 6379,
+    state: "open",
+    service: "moyasar-devkit",
+    version: "Rails 8 · PostgreSQL · Redis · Sidekiq · Rust",
+    title:
+      "Forward Moyasar sandbox webhooks to localhost and trigger test payments from the terminal: a Rails relay and a Rust CLI.",
+    note: "Open source · unofficial · deployed on Render",
+    href: gh("moyasar-devkit"),
+    year: "2026",
+    tags: ["tools", "ruby", "rust"],
   },
   {
     port: 8081,

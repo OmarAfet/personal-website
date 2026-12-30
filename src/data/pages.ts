@@ -31,7 +31,7 @@ const about: Doc = {
   description: `${profile.name}: ${profile.headline}. Riyadh, Saudi Arabia.`,
   blocks: [
     {
-      p: `${profile.name} is an offensive security practitioner and CTF player from Riyadh, Saudi Arabia, and the founder and CEO of DRJAT, an AI exam-preparation platform for the Saudi Qiyas tests.`,
+      p: `${profile.name} is a software engineer from Riyadh, Saudi Arabia, the founder and CEO of DRJAT, an AI exam-preparation platform for the Saudi Qiyas tests, and an offensive security practitioner and CTF player.`,
     },
     {
       p: `On FlagYard he ranks #${fy.rank} of ${n(fy.players)} players at ${fy.level} level, with ${n(fy.points)} points, and has solved ${labs.solved} of the ${labs.all} open lab challenges.${

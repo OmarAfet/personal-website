@@ -4,7 +4,9 @@ export const profile = {
   name: "Omar Afet",
   handle: "OmarAfet",
   // Chosen 2026-10-19 to replace the long X bio everywhere (site, X, LinkedIn, GitHub).
-  headline: "Offensive Security · CTF Player · Founder of DRJAT",
+  // Changed 2026-12-30 by Omar to lead with software engineering: he is applying for
+  // software engineering roles (Moyasar first). Same text on X and LinkedIn.
+  headline: "Software Engineer · Founder of DRJAT · Offensive Security",
   location: "Riyadh, Saudi Arabia",
   url: "https://omarafet.vercel.app",
 };
