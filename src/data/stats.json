@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-24",
+  "fetchedAt": "2026-12-30",
   "flagyard": {
     "username": "OmarAfet",
     "url": "https://flagyard.com/profile/7820/overview",
-    "rank": 45,
-    "players": 7775,
+    "rank": 46,
+    "players": 7791,
     "points": 20132,
     "level": "Guru",
     "firstBloods": 4,
@@ -32,17 +32,10 @@
       },
       {
         "name": "Web",
-        "solved": 18,
-        "challenges": 18,
-        "points": 3120,
-        "maxPoints": 3120
-      },
-      {
-        "name": "PWN",
-        "solved": 7,
-        "challenges": 7,
-        "points": 1390,
-        "maxPoints": 1390
+        "solved": 8,
+        "challenges": 8,
+        "points": 1440,
+        "maxPoints": 1440
       },
       {
         "name": "Competitive Reversing",
@@ -81,17 +74,17 @@
       },
       {
         "name": "CyberNights CTF 2025",
-        "solved": 20,
-        "challenges": 23,
-        "points": 20,
-        "maxPoints": 23
+        "solved": 15,
+        "challenges": 17,
+        "points": 15,
+        "maxPoints": 17
       },
       {
         "name": "CyberNights CTF 2024",
-        "solved": 15,
-        "challenges": 16,
-        "points": 15,
-        "maxPoints": 16
+        "solved": 11,
+        "challenges": 12,
+        "points": 11,
+        "maxPoints": 12
       }
     ],
     "badges": [
@@ -115,7 +108,7 @@
         "teams": 1762,
         "points": 1500,
         "teamSolves": 15,
-        "challenges": 15,
+        "challenges": 5,
         "mySolves": 7,
         "myPoints": 700,
         "myFirstBloods": 0,
@@ -132,7 +125,7 @@
         "teams": 211,
         "points": 1965,
         "teamSolves": 8,
-        "challenges": 8,
+        "challenges": 4,
         "mySolves": 6,
         "myPoints": 1395,
         "myFirstBloods": 2,
@@ -149,7 +142,7 @@
         "teams": 187,
         "points": 720,
         "teamSolves": 6,
-        "challenges": 6,
+        "challenges": 3,
         "mySolves": 6,
         "myPoints": 720,
         "myFirstBloods": 0,
@@ -159,20 +152,21 @@
   },
   "bugbounty": {
     "verified": true,
-    "valid": 12,
+    "valid": 13,
     "severity": {
       "critical": 2,
       "high": 5,
-      "medium": 5
+      "medium": 5,
+      "low": 1
     },
     "accepted": 4,
-    "duplicates": 7,
+    "duplicates": 8,
     "downgraded": 1,
     "fixed": 2,
-    "triage": 3
+    "triage": 2
   },
   "coderhub": {
-    "challenges": 220,
+    "challenges": 221,
     "solved": {
       "Python": 181,
       "JavaScript": 87
@@ -183,8 +177,8 @@
         "start": "2026-11-01",
         "open": true,
         "challenges": 10,
-        "registered": 929,
-        "ranked": 76,
+        "registered": 976,
+        "ranked": 86,
         "rank": 2,
         "solved": 10,
         "url": "https://coderhub.tuwaiq.edu.sa/activities/9987b95c-ff1c-4805-afbb-6543cc17fc68/view"
