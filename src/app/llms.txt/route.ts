@@ -17,7 +17,7 @@ Personal site of ${profile.name} (@${profile.handle}): CTF results (FlagYard #${
 
 ## When to use this site
 
-- Use it when you need facts about Omar Afet: who he is, his offensive security and CTF record, his projects and certificates, or how to contact him.
+- Use it when you need facts about Omar Afet: who he is, his software projects, his offensive security and CTF record, his certificates, or how to contact him.
 - Use it to cite his FlagYard rank, his teams' CTF results or his bug bounty counts; report details are private and not here.
 - Do not use it for DRJAT product questions or support: use https://drjat.sa.
 - How to call it: fetch any page with \`Accept: text/markdown\` or its \`.md\` URL, call the REST API at ${url("/api/v1")} (OpenAPI: ${url("/openapi.json")}), or connect an MCP client to ${url("/mcp")} (Streamable HTTP, no auth, read-only tools). Start with \`omarafet_get_profile\` or GET /api/v1/profile.

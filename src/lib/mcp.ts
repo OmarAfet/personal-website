@@ -19,7 +19,7 @@ export const SERVER = {
 };
 
 export const INSTRUCTIONS =
-  "Read-only facts about Omar Afet (@OmarAfet), an offensive security practitioner and CTF player from Riyadh and the founder of DRJAT. Call omarafet_get_profile first, then the tool for the topic: CTF results, bug bounty counts, projects, achievements or certificates. Numbers come from FlagYard, bugbounty.sa and CoderHub; `fetchedAt` gives their date.";
+  "Read-only facts about Omar Afet (@OmarAfet), a software engineer from Riyadh, the founder of DRJAT, and an offensive security practitioner and CTF player. Call omarafet_get_profile first, then the tool for the topic: CTF results, bug bounty counts, projects, achievements or certificates. Numbers come from FlagYard, bugbounty.sa and CoderHub; `fetchedAt` gives their date.";
 
 const readOnly = {
   readOnlyHint: true,

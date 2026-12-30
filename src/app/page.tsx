@@ -92,6 +92,8 @@ const graph = {
       },
       knowsLanguage: ["ar", "en"],
       knowsAbout: [
+        "Software engineering",
+        "Full-stack web development",
         "Offensive security",
         "Penetration testing",
         "Red teaming",

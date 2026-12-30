@@ -29,13 +29,15 @@ const vga = localFont({
 const fy = stats.flagyard;
 const [event] = fy.events;
 const title = `${profile.name} — ${profile.headline}`;
+// Leads with software engineering, like the headline (Omar, 2026-12-30). It is the text
+// search engines show under the title, so recruiters read it first.
 const description = [
-  `${profile.name} (@${profile.handle}), Riyadh. Offensive security and CTF: `,
-  `FlagYard #${fy.rank} of ${n(fy.players)}`,
+  `${profile.name} (@${profile.handle}), Riyadh. Software engineer, Founder & CEO of DRJAT, ex-COOP at SDAIA. `,
+  `Offensive security and CTF: FlagYard #${fy.rank} of ${n(fy.players)}`,
   event
     ? `, ${ordinal(event.rank)} of ${n(event.teams)} teams in the ${event.name} ${event.stage.toLowerCase()}.`
     : ".",
-  " Founder & CEO of DRJAT, ex-COOP at SDAIA. Projects, achievements, certificates.",
+  " Projects, achievements, certificates.",
 ].join("");
 
 export const metadata: Metadata = {
@@ -48,6 +50,7 @@ export const metadata: Metadata = {
   keywords: [
     profile.name,
     profile.handle,
+    "software engineer",
     "offensive security",
     "red teaming",
     "penetration testing",
