@@ -4,7 +4,8 @@ import stats from "./stats.json";
 // "attack surface"). STATE says what a visitor can open: open = a public site or
 // repository, filtered = private, closed = archived or offline. Ports are picked
 // to fit the project where one fits: 997 is the Saudi ambulance number, 2222 is
-// Cowrie's SSH port, 6379 is Redis's, 25565 is Minecraft's, 6463 is Discord's local RPC port, and
+// Cowrie's SSH port, 3838 is the rustc speedup (about 38 times), 6379 is Redis's, 25565 is
+// Minecraft's, 6463 is Discord's local RPC port, and
 // 7878 is the Rust book's web-server example. nmap sorts by port, so archived and
 // small projects sit on high ports and the scan opens with the strongest work.
 export type Host = {
@@ -102,6 +103,21 @@ const hosts: Host[] = [
     href: "https://dc-designer.vercel.app",
     year: "2026",
     tags: ["product", "typescript"],
+  },
+  {
+    // Added 2026-12-30 at Omar's request. 3838: one test compiles about 38 times faster
+    // (80.7 s to 2.1 s, README of the repo). The patches are not submitted upstream, so the
+    // text does not say "merged".
+    port: 3838,
+    state: "open",
+    service: "rustc-long-line-speedups",
+    version: "Rust · rustc_span",
+    title:
+      "Four Rust compiler patches for code with very long lines: one test went from 80.7 s to 2.1 s, with the same compiled output.",
+    note: "Found while measuring SteelMC builds",
+    href: gh("rustc-long-line-speedups"),
+    year: "2026",
+    tags: ["systems", "rust"],
   },
   {
     // Added 2026-12-30. 6379 is Redis's port: the relay's jobs (Sidekiq) and
