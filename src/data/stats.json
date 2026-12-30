@@ -3,17 +3,17 @@
   "flagyard": {
     "username": "OmarAfet",
     "url": "https://flagyard.com/profile/7820/overview",
-    "rank": 46,
-    "players": 7791,
-    "points": 20132,
+    "rank": 45,
+    "players": 7792,
+    "points": 20372,
     "level": "Guru",
-    "firstBloods": 4,
-    "solves": 138,
+    "firstBloods": 5,
+    "solves": 139,
     "byDifficulty": {
       "easy": 83,
       "hard": 32,
       "insane": 10,
-      "medium": 44
+      "medium": 45
     },
     "labs": [
       {
@@ -67,10 +67,10 @@
       },
       {
         "name": "Reverse Engineering",
-        "solved": 21,
-        "challenges": 23,
-        "points": 3670,
-        "maxPoints": 3970
+        "solved": 22,
+        "challenges": 24,
+        "points": 3870,
+        "maxPoints": 4170
       },
       {
         "name": "CyberNights CTF 2025",
@@ -163,7 +163,7 @@
     "duplicates": 8,
     "downgraded": 1,
     "fixed": 2,
-    "triage": 2
+    "triage": 3
   },
   "coderhub": {
     "challenges": 221,
@@ -177,8 +177,8 @@
         "start": "2026-11-01",
         "open": true,
         "challenges": 10,
-        "registered": 976,
-        "ranked": 86,
+        "registered": 980,
+        "ranked": 89,
         "rank": 2,
         "solved": 10,
         "url": "https://coderhub.tuwaiq.edu.sa/activities/9987b95c-ff1c-4805-afbb-6543cc17fc68/view"
@@ -186,7 +186,7 @@
     ]
   },
   "writeups": {
-    "challenges": 193,
-    "solved": 169
+    "challenges": 194,
+    "solved": 170
   }
 }
